@@ -1,0 +1,281 @@
+{
+  "users": [
+    {
+      "email": "lala@la.com",
+      "password": "$2b$10$PYGFV7Ss4xA3mjDjLtn2OuUiQ9XSxfUvfLC49AgoWkF8FNNwCGeMK",
+      "role": "admin",
+      "id": "hFtlXpWdQ6k",
+      "favoriteMovies": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "email": "user@bebe.com",
+      "password": "$2b$10$CA41oSmu6cMS0OafDXdi5eTCcGEIoXXHvlwYIj9VE.rDwgTbiIkuy",
+      "role": "user",
+      "id": "RwwKsKia44U",
+      "favoriteMovies": [
+        "2"
+      ]
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "$2b$10$X8vI9QAWlwaCEKweY9qvBeAdDFOG.BEud01NqgzLZuQyRCxHJkSky",
+      "role": "admin",
+      "id": "7PLYzNj1W1Q",
+      "favoriteMovies": [
+        "1"
+      ],
+      "name": "admin",
+      "avatar": "https://static.vecteezy.com/system/resources/previews/039/845/007/non_2x/placeholder-avatar-female-person-default-woman-avatar-image-gray-profile-anonymous-face-picture-illustration-isolated-on-white-vector.jpg"
+    },
+    {
+      "email": "aaa@gmail.com",
+      "password": "$2b$10$063WmFoNQWER4fisPOiRjORBAxGO7z9c7Yynd9FvKYKL1lSTGC5r2",
+      "role": "user",
+      "id": "JlqY7XrERgA",
+      "favoriteMovies": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "email": "asa@gmail.com",
+      "password": "$2b$10$WqNBbVYq5klkIGzGlsNncezWW.zm2h9OIejzZ6iHmGQXesdjjnC8q",
+      "role": "user",
+      "id": "3cAzlLJn8bU"
+    },
+    {
+      "email": "azeke@gmail.com",
+      "password": "$2b$10$cB5KcgkoSDDzFYOHAB9/pO1IsdhTRZUIZgKrQaN0rVUgNrDz9JNa2",
+      "role": "user",
+      "id": "hhCbVzQ6sHo"
+    },
+    {
+      "email": "ainur@gmail.com",
+      "password": "$2b$10$wDH3ZnUPeh9OWUKuiF2vDeZH/KGtGmzI5aX5SUIkru8SnEasXrW7O",
+      "role": "user",
+      "id": "xeCXRm8DUDI"
+    },
+    {
+      "email": "qw@email.com",
+      "password": "$2b$10$qfMgexTOWevX8VQeNOMFTeCi6f1J6KpCesLmU4e4Jp26pNvikPISW",
+      "role": "user",
+      "id": "IMGPAas--so"
+    },
+    {
+      "email": "aya@gmail.com",
+      "password": "$2b$10$7R90I//zSDdSeCrql6bvDu9rea40HsXxFtGFO2JDro1xa0rjGe6lq",
+      "role": "user",
+      "id": "-apfwrlmYvQ"
+    },
+    {
+      "email": "aaa@gmail.com",
+      "password": "$2b$10$aTVOsvyn8RPa1Rw2DbqHz.WlWR2bk/.YTJ67Mhm6ol47ZeVXG.dZ.",
+      "role": "user",
+      "id": "aOvnH4jHpRg"
+    },
+    {
+      "email": "user@gmail.com",
+      "password": "$2b$10$/84TJCrOp6PbCmUbsXJijuov6T.q7EZQO.uyWXfr06px3g6qe0cC.",
+      "role": "user",
+      "id": "_Ez29BMYDZg",
+      "name": "user",
+      "avatar": "https://www.nawt.org.uk/media/filer_public_thumbnails/filer_public/3b/9b/3b9b4c93-fd91-4643-9f78-54097522598c/cat_communication_blog.jpg__1500x1000_q80_crop_progressive_subsampling-2_upscale.jpg",
+      "favoriteMovies": [
+        "J5bgJMafD4M",
+        "SnMcq-8bCZ0"
+      ]
+    },
+    {
+      "email": "user2@gmail.com",
+      "password": "$2b$10$Pigy0LC5d3yAKGZEJtWQJ.ndv1EeAJq8Xg9wxb0WQhzR7HVhZQaJK",
+      "role": "user",
+      "id": "MCw6G9UJIBk",
+      "favoriteMovies": [
+        "Aq8boRr0qZs",
+        "j-jMcirL7ik"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "2",
+      "name": "Horror"
+    },
+    {
+      "id": "3",
+      "name": "Action"
+    },
+    {
+      "id": "4",
+      "name": "Sci-Fi"
+    },
+    {
+      "id": "5",
+      "name": "Drama"
+    },
+    {
+      "name": "Romance",
+      "id": "zFxqkGCwfcs"
+    },
+    {
+      "name": "Comedy",
+      "id": "ZLd34fYwp90"
+    }
+  ],
+  "movies": [
+    {
+      "title": "The Matrix",
+      "categories": [
+        {
+          "id": "4",
+          "name": "Sci-Fi"
+        },
+        {
+          "id": "3",
+          "name": "Action"
+        }
+      ],
+      "year": 1999,
+      "description": "A hacker discovers the true reality is a simulation.",
+      "poster": "https://avatars.mds.yandex.net/i?id=3a84461909d4745c1c93606bfa81d0f9_l-4835468-images-thumbs&ref=rim&n=13&w=1200&h=1800",
+      "trailer": "vKQi3bBA1y8",
+      "id": "2",
+      "country": {
+        "id": "1",
+        "name": "USA"
+      }
+    },
+    {
+      "title": "The Mask",
+      "categories": [
+        {
+          "id": "ZLd34fYwp90",
+          "name": "Comedy"
+        }
+      ],
+      "year": 1994,
+      "description": "A modest, shy bank employee is so insecure that he feels insecure around beautiful girls.",
+      "poster": "https://avatars.mds.yandex.net/i?id=b44f567cef4e100bf03f7bef64fd02e8_l-4885489-images-thumbs&n=13",
+      "trailer": "LZl69yk5lEY",
+      "id": "SnMcq-8bCZ0",
+      "country": {
+        "id": "1",
+        "name": "USA"
+      }
+    },
+    {
+      "title": "1+1",
+      "categories": [
+        {
+          "name": "Comedy",
+          "id": "ZLd34fYwp90"
+        },
+        {
+          "id": "3",
+          "name": "Action"
+        }
+      ],
+      "year": 2021,
+      "description": "romatic movies 1+1",
+      "poster": "https://kinobase.org/storage/360x534/posters/2019/08/c4f03424999041a61eed.jpg",
+      "trailer": "oK5hMNxqsFA",
+      "id": "j-jMcirL7ik",
+      "country": {
+        "id": "1",
+        "name": "USA"
+      }
+    },
+    {
+      "title": "Titanic",
+      "categories": [
+        {
+          "id": "5",
+          "name": "Drama"
+        },
+        {
+          "id": "zFxqkGCwfcs",
+          "name": "Romance"
+        }
+      ],
+      "year": 1997,
+      "description": "On the maiden and last voyage of the luxurious Titanic, two people meet.",
+      "poster": "https://m.media-amazon.com/images/I/811lT7khIrL._AC_UF894,1000_QL80_.jpg",
+      "trailer": "kVrqfYjkTdQ",
+      "id": "J5bgJMafD4M",
+      "country": {
+        "id": "2",
+        "name": "UK"
+      }
+    },
+    {
+      "title": "The Maze Runner",
+      "categories": [
+        {
+          "id": "4",
+          "name": "Sci-Fi"
+        }
+      ],
+      "year": 2014,
+      "description": "The main character is a teenager, Thomas, who wakes up in an elevator but remembers nothing except his name.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjUyNTA3MTAyM15BMl5BanBnXkFtZTgwOTEyMTkyMjE@._V1_FMjpg_UX1000_.jpg",
+      "trailer": "AwwbhhjQ9Xk",
+      "id": "nfb7mo1xi-4",
+      "country": {
+        "id": "4",
+        "name": "Japan"
+      }
+    },
+    {
+      "title": "IT",
+      "categories": [
+        {
+          "id": "2",
+          "name": "Horror"
+        }
+      ],
+      "country": {
+        "id": "1",
+        "name": "USA"
+      },
+      "year": 2017,
+      "description": "In the summer of 1989, a group of bullied kids band together to destroy a shape-shifting monster, which disguises itself as a clown and preys on the children of Derry, their small Maine town.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/It_%282017%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "trailer": "FnCdOQsX5kc",
+      "id": "Aq8boRr0qZs"
+    }
+  ],
+  "countries": [
+    {
+      "id": "1",
+      "name": "USA"
+    },
+    {
+      "id": "2",
+      "name": "UK"
+    },
+    {
+      "id": "3",
+      "name": "South Korea"
+    },
+    {
+      "id": "4",
+      "name": "Japan"
+    },
+    {
+      "id": "5",
+      "name": "China"
+    },
+    {
+      "id": "6",
+      "name": "Kazakhstan"
+    },
+    {
+      "id": "7",
+      "name": "Russian"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

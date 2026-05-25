@@ -1,0 +1,257 @@
+
+.profile-wrapper {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #0f1220 0%, #1a1f3a 100%);
+  font-family: 'Poppins', sans-serif;
+  color: #e5e7eb;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: white;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.profile-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.profile-card,
+.profile-container {
+  background: #1b1f36;
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(170, 59, 255, 0.2);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.profile-card {
+  max-width: 550px;
+  width: 100%;
+  position: relative;
+}
+
+.admin-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #aa3bff, #7b2cbf);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 12px;
+  color: white;
+  box-shadow: 0 4px 15px rgba(170, 59, 255, 0.4);
+  letter-spacing: 1px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.form-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #a3a7bb;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+.avatar-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #aa3bff;
+  box-shadow: 0 0 30px rgba(170, 59, 255, 0.4);
+}
+
+
+.profile-card input {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 2px solid rgba(170, 59, 255, 0.2);
+  outline: none;
+  background: #232742;
+  color: white;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.profile-card input:focus {
+  border-color: #aa3bff;
+  box-shadow: 0 0 15px rgba(170, 59, 255, 0.3);
+  background: #2a2f4a;
+}
+
+.profile-card input::placeholder {
+  color: #6c757d;
+}
+
+.email {
+  margin-top: 16px;
+  font-size: 15px;
+  color: #a3a7bb;
+  padding: 12px;
+  background: rgba(170, 59, 255, 0.1);
+  border-radius: 10px;
+  border-left: 3px solid #aa3bff;
+}
+
+
+.profile-card button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #aa3bff, #7b2cbf);
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(170, 59, 255, 0.3);
+}
+
+.profile-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(170, 59, 255, 0.5);
+}
+
+.profile-container h2 {
+  margin-bottom: 15px;
+}
+
+.empty {
+  color: #a3a7bb;
+}
+
+
+.favorites-grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.favorites-grid::-webkit-scrollbar {
+  height: 6px;
+}
+
+.favorites-grid::-webkit-scrollbar-track {
+  background: rgba(170, 59, 255, 0.1);
+  border-radius: 10px;
+}
+
+.favorites-grid::-webkit-scrollbar-thumb {
+  background: #aa3bff;
+  border-radius: 10px;
+}
+
+.favorites-grid::-webkit-scrollbar-thumb:hover {
+  background: #7b2cbf;
+}
+
+
+.favorite-card {
+  background: #232742;
+  padding: 10px;
+  border-radius: 14px;
+  text-align: center;
+  transition: 0.3s;
+  flex-shrink: 0;
+  width: 180px;
+  border: 1px solid rgba(170, 59, 255, 0.1);
+}
+
+.favorite-card:hover {
+  transform: translateY(-5px);
+}
+
+.favorite-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  object-position: center;
+  background: #0f1220;
+  border-radius: 10px;
+}
+
+.favorite-card h3 {
+  font-size: 14px;
+  margin: 8px 0 4px;
+}
+
+.favorite-card p {
+  color: #a3a7bb;
+  font-size: 12px;
+}
+
+
+.remove-btn {
+  margin-top: 8px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: #1b1f36;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.modal-buttons button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-buttons .danger {
+  background: #ff4d6d;
+  color: white;
+}
